@@ -3,7 +3,7 @@
 #include <vector>
 #include <cstddef>
 
-static inline std::vector<std::size_t> prefixFunction(const std::string& pattern){
+inline std::vector<std::size_t> prefixFunction(const std::string& pattern){
     std::size_t size = pattern.size();
     std::vector<std::size_t> pf(size,0);
 
